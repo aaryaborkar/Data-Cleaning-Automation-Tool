@@ -1,4 +1,4 @@
-import pandas as pd;
+import pandas as pd
 from analysis import analyze_dataset
 from cleaning import clean_dataset
 from validation import validate_dataset
