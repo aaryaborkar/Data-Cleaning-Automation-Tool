@@ -103,3 +103,7 @@ https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis
 ## Project Outcome
 
 The project demonstrates how Python can automate data preprocessing and quality validation, while Tableau helps communicate the results through visual analytics.
+
+## Dashboard Preview
+
+![Customer Personality Analysis Dashboard](images/customer_dashboard.png)
